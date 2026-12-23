@@ -68,6 +68,11 @@
     "type": "Electronics",
     "status": "FEATURED"
   }, {
+    "id": "tws",
+    "title": "Twitch Watch Stats",
+    "github": "komed3/TwitchWatchStats",
+    "type": "Firefox Add-on"
+  }, {
     "id": "translatehub",
     "title": "TranslateHub",
     "github": "komed3/TranslateHub",
